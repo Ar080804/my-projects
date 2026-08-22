@@ -1,0 +1,185 @@
+\documentclass[10pt]{article}
+\usepackage[margin=0.18in]{geometry}
+\usepackage{romannum}
+\usepackage[most]{tcolorbox}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{tabularx}
+\usepackage{multicol}
+\usepackage{multirow}
+\usepackage{xcolor}
+\usepackage{tikz}
+\newcolumntype{C}{>{\centering\arraybackslash}X}
+\newcommand{\ts}{\textsuperscript}
+\usepackage{fontawesome}
+\usepackage{tabularx, colortbl}
+\usepackage{bbding}
+\usepackage[misc]{ifsym}
+\setlist[itemize]{noitemsep, topsep=0pt, parsep=0pt, partopsep=0pt}
+\addtolength{\parskip}{-1.8mm}
+\newlist{tabitemize}{itemize}{1}
+\setlist[tabitemize]{nosep,
+                  topsep=0pt,
+                  partopsep=0pt,
+                  leftmargin=*,
+                  label=\textbullet,
+                  before=\vspace{0.3\baselineskip},
+                  after=\vspace{-\baselineskip}
+                  }
+\renewcommand\tabularxcolumn[1]{m{#1}}
+\newcolumntype{M}[1]{>{\centering\arraybackslash}m{#1}}
+\tcbset{
+    frame code={}
+    center title,
+    left=0pt,
+    right=0pt,
+    top=0pt,
+    bottom=0pt,
+    colback=gray!50,
+    colframe=white,
+    width=\linewidth,
+    enlarge left by=0mm,
+    boxsep=3pt,
+    arc=0pt, outer arc=0pt,
+    }
+
+\begin{document}
+{\renewcommand{\baselinestretch}{1.0}
+
+%==================== HEADER ====================
+\noindent{\huge\textbf{\sc{Aditya Raunak}}}\\[-2mm]
+\noindent\small{Third-Year Undergraduate} \hfill \small{\href{mailto:adityark24@iitk.ac.in}{\faEnvelope\space adityark24@iitk.ac.in}}\\[-2mm]
+\noindent\small{Department of Materials Science and Engineering} \hfill \small{\href{https://github.com/Ar080804}{\faGithub\space Ar080804} $|$ \href{https://www.linkedin.com/in/aditya-raunak-bb88472ab}{\faLinkedinSquare\space Aditya Raunak}}\\[-1mm]
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{-6mm}
+
+%==================== ACADEMIC QUALIFICATIONS ====================
+{\Large\textbf{\begin{tcolorbox}[center]\textsc{Academic Qualifications}\end{tcolorbox}}}
+\vspace{-4mm}
+\begin{center}
+\begin{tabular}{|p{2.5cm}|p{6.0cm}|p{7.5cm}|p{2.2cm}|}
+\hline
+\centering{\textbf{Year}} & \centering{\textbf{Degree/Certificate}} & \centering{\textbf{Institute}} & \centering{\textbf{Performance}} \tabularnewline
+\hline
+\centering{2024 -- Present} & \centering{B.Tech (MSE)} & \centering{Indian Institute of Technology Kanpur} & \centering{\textbf{7.8/10}} \tabularnewline
+\hline
+\centering{2023} & \centering{CBSE (\Romannum{12})} & \centering{Vidhya Niketan High School} & \centering{\textbf{90.6\%}} \tabularnewline
+\hline
+\centering{2021} & \centering{CBSE (\Romannum{10})} & \centering{St. Karen's High School} & \centering{\textbf{94.8\%}} \tabularnewline
+\hline
+\end{tabular}
+\end{center}
+
+%==================== PROGRAMMING EXPERIENCE ====================
+\vspace{-3mm}
+{\large\textbf{\begin{tcolorbox}[center]\textsc{Programming Experience}\end{tcolorbox}}}
+\vspace{-2pt}
+\begin{itemize}[leftmargin=4mm]
+\item Solved \textbf{500+ problems combined} across \textbf{\href{https://leetcode.com/u/adityark24/}{LeetCode}}, \textbf{\href{https://geeksforgeeks.org/profile/raunakatads}{GFG}} and \textbf{\href{https://codeforces.com/profile/aasta__0802}{Codeforces}}, on \textbf{Dynamic Programming}, \textbf{Graphs}, \textbf{Greedy Algorithms}
+\end{itemize}
+
+%==================== KEY PROJECTS ====================
+\vspace{-2mm}
+{\large\textbf{\begin{tcolorbox}[center]\textsc{Key Projects}\end{tcolorbox}}}
+\vspace{-2mm}
+
+%---------- Roommate Finder ----------
+\noindent\textbf{\textsc{Roommate Finder --- Property Discovery \& Matching Platform}} $|$ \textit{Self Project} $|$ \href{https://github.com/Ar080804/my-projects/tree/main/Roomate\%20Finder\%20\%E2\%80\%94\%20Property\%20Discovery\%20\%26\%20Matching\%20Platform\%20\%7C\%20Self\%20Project}{\faGithub} \hfill \textcolor{black!90}{\small\textit{2026}}\\[-6pt]
+\begin{itemize}[leftmargin=4mm]
+\item Developed a full-stack property and roommate matching platform utilizing \textbf{React.js, Node.js, and Express.js} with indexed queries
+\item Engineered a \textbf{compatibility-based search algorithm} to recommend optimal flatmates leveraging \textbf{user profile} attributes and budget
+\item Integrated \textbf{Socket.io} for bidirectional communication, enabling \textbf{real-time messaging}, notifications, and persistent chat history
+\item Implemented secure \textbf{JWT authentication}, role-based access control, and scalable \textbf{RESTful APIs} to handle dynamic property queries
+\end{itemize}
+
+\vspace{-3pt}
+%---------- Game Theory & OPEC ----------
+\noindent\textbf{\textsc{Game Theory \& OPEC Strategic Modeling}} $|$ \textit{Python, R, Tableau} $|$ \textit{PPOC} \hfill \textcolor{black!90}{\small\textit{Jun'26 -- ongoing}}\\[-6pt]
+\begin{itemize}[leftmargin=4mm]
+\item Developed a \textbf{game-theoretic model} mapping \textbf{OPEC's strategic production-decision landscape} to analyze global energy markets
+\item Executed weekly research sprints (6--8 hrs/wk) across a 4-week curriculum using \textbf{Python, R, and Tableau} to analyze crude-oil data
+\item Co-authored a published research document as \textbf{PPOC's official output}, contributing to \textbf{450+ hours} of collaborative cohort analysis
+\item Integrated core \textbf{economic theory} with cross-domain analytics to evaluate the strategic impact of policy shifts on \textbf{crude-oil} pricing
+\end{itemize}
+
+\vspace{-3pt}
+%---------- Project Isotherm ----------
+\noindent\textbf{\textsc{Met-Quest'26: Project Isotherm}} $|$ \textit{Materials Society} $|$ \href{https://github.com/Ar080804/my-projects.git}{\faGithub} \hfill \textcolor{black!90}{\small\textit{Mar'26}}\\[-6pt]
+\begin{itemize}[leftmargin=4mm]
+\item Architected an interactive phase diagram tool, digitizing liquidus and solvus boundaries into a data layer via \textbf{WebPlotDigitizer}
+\item Engineered a robust \textbf{C/C++ thermodynamic engine} achieving \textbf{$\pm$10$^\circ$C accuracy} for precise \textbf{equilibrium phase} classifications
+\item Implemented the \textbf{Lever Rule} to dynamically compute \textbf{real-time phase fractions} alongside representative \textbf{microstructure} visuals
+\item Designed a \textbf{responsive graphical interface} to plot complex \textbf{binary phase curves} and handle interactive coordinate user queries
+\end{itemize}
+
+\vspace{-3pt}
+%---------- PUF Modeling & Inference ----------
+\noindent\textbf{\textsc{Machine Learning: PUF Modeling \& Inference}} $|$ \textit{CS771, Course Project} $|$ \textit{Prof.\ Purushottam Kar} $|$ \href{https://github.com/Ar080804/my-projects.git}{\faGithub} \hfill \textcolor{black!90}{\small\textit{Jun'26 -- ongoing}}\\[-6pt]
+\begin{itemize}[leftmargin=4mm]
+\item Mapped non-linear challenges into a \textbf{288-D feature space} via polynomial expansion, training a \textbf{LinearSVC} with \textbf{$>$99\% accuracy}
+\item Developed a Gaussian inference model for MNIST digit inpainting utilizing \textbf{Schur complements} and mathematical pseudo-inverses
+\item Engineered an \textbf{Expectation-Maximization} pipeline predicting AQI, comparing \textbf{Ridge mixtures} against Decision Tree ensembles
+\item Executed extensive hyperparameter tuning and model validation utilizing robust \textbf{k-fold cross-validation} techniques
+\end{itemize}
+
+\vspace{-3pt}
+%---------- Blockchain ----------
+\noindent\textbf{\textsc{Block Master}} $|$ \textit{ACA Summer Project, IITK} $|$ \href{https://github.com/Ar080804/my-projects.git}{\faGithub} \hfill \textcolor{black!90}{\small\textit{Summer '25}}\\[-6pt]
+\begin{itemize}[leftmargin=4mm]
+\item Explored core \textbf{cryptographic primitives} including \textbf{SHA-256} hashing, secure \textbf{Merkle trees}, and \textbf{Proof-of-Work} consensus models
+\item Built a functional \textbf{blockchain prototype} demonstrating block creation, cryptographic header validation, and P2P broadcasts
+\item Implemented \textbf{ECDSA digital signatures} to verify transaction authenticity and prevent unauthorized \textbf{ledger tampering} across nodes
+\item Designed a peer networking module using socket programming while studying \textbf{EVM architecture} for decentralized applications
+\end{itemize}
+
+%==================== TECHNICAL SKILLS ====================
+\vspace{-2mm}
+{\large\textbf{\begin{tcolorbox}[center]\textsc{Technical Skills}\end{tcolorbox}}}
+\vspace{-3mm}
+\begin{itemize}[leftmargin=*, label=\textbullet, noitemsep, topsep=2pt]
+  \item \textbf{Languages:} C \textbar\ C++ \textbar\ Python \textbar\ SQL \quad \textbullet\ \textbf{Web \& Frameworks:} React.js \textbar\ Express.js \textbar\ Node.js \textbar\ Socket.io
+  \item \textbf{Embedded \& Hardware:} Arduino \textbar\ ESP32 \textbar\ DabbleESP32 \quad \textbullet\ \textbf{ML/Tools:} NumPy \textbar\ pandas \textbar\ scikit-learn \textbar\ Git \textbar\ GitHub \textbar\ \LaTeX\ \textbar\ Linux
+\end{itemize}
+
+%==================== RELEVANT COURSEWORK ====================
+\vspace{-2mm}
+{\large{\begin{tcolorbox}[center]\textsc{\textbf{Relevant Coursework}}\end{tcolorbox}}}
+\vspace{-5mm}
+\begin{center}
+\begin{tabularx}{\linewidth}{|>{\centering\arraybackslash}X|>{\centering\arraybackslash}X|>{\centering\arraybackslash}X|}
+    \hline
+    Intro to Machine Learning (CS771) & Bayesian Models (CGS698C) & Fundamentals of Computing I (ESC111)\\
+    \hline
+    Fundamentals of Computing II (ESC112) & Single Variable Calculus (MTH111) & App.\ of Calculus \& Multivar.\ Calc.\ (MTH112)\\
+    \hline
+    Linear Algebra (MTH113) & Ordinary Diff.\ Equations (MTH114) & Intro to Electronics (ESC201)\\
+    \hline
+\end{tabularx}
+\end{center}
+
+%==================== EXTRACURRICULARS ====================
+\vspace{-3mm}
+{\large{\begin{tcolorbox}[center]\textsc{\textbf{Extracurriculars}}\end{tcolorbox}}}
+\vspace{-3mm}
+\begin{itemize}[leftmargin=4mm]
+    \item Played the \textbf{lead acting role} in the \textbf{Galaxy Inter-Hall Film Making} competition, collaborating with a \textbf{multi-disciplinary team} to script and produce a short film under tight deadlines.
+\end{itemize}
+
+%==================== POSITIONS OF RESPONSIBILITY ====================
+\vspace{-3mm}
+{\large{\begin{tcolorbox}[center]\textsc{\textbf{Positions of Responsibility}}\end{tcolorbox}}}
+\vspace{-3mm}
+
+\noindent\colorbox{gray!15}{%
+    \makebox[\dimexpr\textwidth-2\fboxsep\relax]{%
+        \textbf{Leader, Archery Society} $|$ \textit{IIT Kanpur} \hfill \textit{May '26 -- Present}%
+    }%
+}
+\vspace{-1.5mm}
+\begin{itemize}[leftmargin=4mm, itemsep=1pt, parsep=0pt]
+    \item Directed a team of \textbf{11 secretaries} in planning and organizing \textbf{campus workshops}.
+    \item Managed an operational budget of \textbf{INR 40K+}, optimizing resources and significantly boosting \textbf{student participation}.
+\end{itemize}
+
+}
+\end{document}
