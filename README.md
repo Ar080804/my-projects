@@ -1,64 +1,101 @@
-<div align="center">
-  <h1>🚀 Aditya Raunak's Project Portfolio</h1>
-  <p><b>Second-Year Undergraduate | Department of Materials Science and Engineering | IIT Kanpur</b></p>
-  
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/Aditya%20Raunak)
-  [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:adityark24@iitk.ac.in)
-</div>
+# 🚀 Aditya Raunak — Project Portfolio
+
+**Third-Year Undergraduate | Materials Science & Engineering | IIT Kanpur**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Aditya%20Raunak-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/aditya-raunak-bb88472ab)
+[![GitHub](https://img.shields.io/badge/GitHub-Ar080804-black?style=flat&logo=github)](https://github.com/Ar080804)
+[![Email](https://img.shields.io/badge/Email-adityark24@iitk.ac.in-red?style=flat&logo=gmail)](mailto:adityark24@iitk.ac.in)
 
 ---
 
-Welcome to my central project repository! I am passionate about full-stack development, software engineering, machine learning, and hardware integration. Below is a curated collection of my technical projects ranging from web platforms and blockchain architectures to embedded systems.
+## 🗂️ Projects
 
-## 🛠️ Tech Stack & Skills
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![NodeJS](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
+### 🏠 [FlatMatch — Property Discovery & Matching Platform](./FlatMatch)
+> **React · Node.js · Express.js · PostgreSQL · JWT** | *2026*
+
+A full-stack rental platform designed to connect landlords and tenants seamlessly with smart compatibility matching.
+
+- Engineered **role-based dashboards** for landlords and tenants with dedicated workflows and permissions
+- Built a **compatibility scoring algorithm** that matches flatmates based on lifestyle habits, sleep schedules, and cleanliness
+- Implemented **JWT + bcrypt** authentication with secure role-based access control
+- Designed fast **PostgreSQL** queries with advanced filtering by location and budget
+- Built a responsive **React + Vite** frontend managed via Context API
 
 ---
 
-## 💻 Featured Projects
+### 🔐 [CS771: PUF Modeling & Inference](./CS771-PUF-Modeling)
+> **Python · NumPy · scikit-learn · LaTeX** | *CS771 Course Project, Prof. Purushottam Kar* | *Jun 2026*
 
-### 🔗 [Blockchain Architecture](https://github.com/BlockMasterACASummerProject2025/assignment-3-Ar080804)
-> **Association of Computing Activities (ACA), IITK** | *Summer 2025*
-* Explored cryptographic primitives (**SHA-256 hashing, Merkle trees, digital signatures**) and distributed consensus mechanisms (Proof-of-Work).
-* Implemented a functional **blockchain prototype** demonstrating block creation, chain validation, tamper detection, and decentralized peer-to-peer transaction broadcasting from scratch.
+Machine learning attacks on Physical Unclonable Functions (PUFs) — a hardware security primitive.
 
-### 🏠 [Roomble — Property Discovery & Matching Platform](https://github.com/Shlok-Jain/Roomble)
-> **MERN Stack** | *2025*
-* Developed a full-stack web application using **MongoDB, Express.js, React.js, and Node.js** to connect tenants, landlords, and flatmates.
-* Designed a **compatibility-based matching algorithm** that ranks optimal flatmate and property matches using user preferences and location data.
-* Integrated **Socket.io** for real-time bidirectional communication, enabling live notifications and instant messaging.
+- **Assignment 1 — Hamming PUF:** Mapped 32-bit challenges to a **288-D feature space** to linearize the PUF's cross-product boundary; trained `LinearSVC` achieving **>99% test accuracy**
+- **Assignment 2 — Latent Arbiter PUF:** Implemented a **Hard-EM (Alternating Optimization)** algorithm from scratch to jointly learn a dual-PUF model and recover corrupted latent bits with **>99.8% train** and **99.35% test accuracy**
+- All mathematical derivations typeset in **NeurIPS-formatted LaTeX**
 
-### 🏢 Roommate Finder REST API & React Frontend
-> **Node.js, Express, PostgreSQL, React, Vite** | *2026*
-* Built a complete RESTful API using **Express and PostgreSQL** for managing property listings, user profiles, and compatibility scoring.
-* Implemented **JWT-based authentication** with secure role-based access control (Tenants vs. Landlords).
-* Engineered a sleek, glassmorphic **React frontend** utilizing modern Context API for state management and real-time database filtering.
+---
 
-### 🧪 Project Isotherm: Interactive Ag-Mg Binary Phase Oracle
-> **C, C++, Python, SQL** | *May 2026*
-* Architected a **web-based Interactive Binary Phase Diagram** tool for the Ag-Mg system, digitizing phase boundaries into piecewise-linear coordinate arrays.
-* Engineered a thermodynamic **phase-prediction engine** in C/C++ achieving **±10°C / ±2 at.%** prediction accuracy across the binary phase space.
-* Implemented the Lever Rule algorithm to compute equilibrium phase fractions in real-time, coupled with representative microstructure visualizations.
+### 📊 [Bayesian Modeling & Data Analysis](./Bayesian-Modeling-Data-Analysis)
+> **Python · NumPy · SciPy · Matplotlib** | *CGS698C Coursework* | *2025–26*
 
-### 🔐 Hamming PUF Cryptanalysis
-> **Python, NumPy, scikit-learn** | *June 2026*
-* Derived a mathematical feature map that linearizes the response function of a **32-bit Hamming Physical Unclonable Function**.
-* Trained a **LinearSVC** model via scikit-learn, systematically tuning hyperparameters to maximize test accuracy.
-* Demonstrated that **>99% test accuracy** is achievable with a compact, efficiently computable feature representation.
+Statistical modeling for hypothesis testing and posterior distribution estimation.
 
-### 🚙 Bluetooth-Controlled Mars Rover
-> **C/C++, Arduino, ESP32** | *2025*
-* Designed and fabricated a Mars Rover prototype integrating an **ESP32 microcontroller** with dual DC motor assemblies using differential-drive kinematics.
-* Developed embedded **C/C++ firmware** translating smartphone gamepad inputs into motor velocity vectors via trigonometric decomposition.
-* Integrated the **DabbleESP32** Bluetooth library for real-time wireless control and rapid maneuverability.
+- Built **Hamiltonian Monte Carlo (HMC)** from scratch using leapfrog integration and gradient computation
+- Applied **Grid Approximation, MCMC, and Bayesian Linear & Poisson Regression** to cognitive datasets
+- Evaluated model fits via **LPPD, Deviance, and LOO cross-validation** with credible intervals
+
+---
+
+### ⛓️ [Block Master — Blockchain Prototype](./blockchain)
+> **C++ · SHA-256 · ECDSA · Socket Programming** | *ACA Summer Project, IITK* | *Summer 2025*
+
+A functional blockchain built from scratch exploring core cryptographic and distributed systems concepts.
+
+- Implemented **SHA-256 hashing**, secure **Merkle trees**, and **Proof-of-Work** consensus from scratch
+- Engineered **ECDSA digital signatures** to verify transaction authenticity and prevent ledger tampering
+- Designed a **P2P peer networking module** via socket programming and studied **EVM architecture**
+
+---
+
+### 🏘️ [Roomble — Flatmate Finder Platform](./roomble)
+> **MongoDB · Express.js · React.js · Node.js · Socket.io** | *2025*
+
+A MERN-stack web application to connect tenants, landlords, and flatmates.
+
+- Designed a **compatibility-based matching algorithm** ranking flatmates using preferences and location data
+- Integrated **Socket.io** for real-time bidirectional messaging and live notifications
+- Built secure **JWT authentication** with role-based access control
+
+---
+
+### 🤖 [Machine Learning: PUF Modeling Assignments](./Machine%20Learning:%20PUF%20Modeling%20%26%20Inference%20|%20CS771,%20Major%20Assignment%20|%20Python,%20scikit-learn%20)
+> **Python · scikit-learn · NumPy** | *CS771 Major Assignments*
+
+Supporting assignment work for the CS771 ML course covering PUF cryptanalysis, Gaussian inference, and EM pipelines.
+
+- Developed **Gaussian inference model** for MNIST digit inpainting using Schur complements
+- Engineered an **Expectation-Maximization** pipeline for AQI prediction comparing Ridge mixtures vs Decision Trees
+- Executed **k-fold cross-validation** and hyperparameter tuning across all models
+
+---
+
+## 🛠️ Tech Stack
+
+| Domain | Technologies |
+|---|---|
+| **Languages** | C · C++ · Python · JavaScript · SQL |
+| **Web & Frameworks** | React.js · Node.js · Express.js · Socket.io · Vite |
+| **Databases** | PostgreSQL · MongoDB |
+| **ML / Data** | NumPy · SciPy · pandas · scikit-learn · Matplotlib |
+| **Security** | JWT · bcrypt · ECDSA · SHA-256 |
+| **Tools** | Git · GitHub · Linux · LaTeX |
 
 ---
 
 ## 📈 Competitive Programming
-- Solved **500+ problems** across **LeetCode** and **Codeforces**.
-- Proficient in Data Structures, Dynamic Programming, Graph Theory, Greedy Algorithms, and Number Theory.
+
+- Solved **500+ problems** across **LeetCode**, **GFG**, and **Codeforces**
+- Strong in **Dynamic Programming · Graph Theory · Greedy Algorithms · Number Theory**
+
+---
+
+*All projects reflect work done as part of coursework, self-learning, and institute-level competitions at IIT Kanpur.*
