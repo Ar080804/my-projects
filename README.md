@@ -10,6 +10,16 @@ I’m a third-year B.Tech student at IIT Kanpur. I work on backend services, ful
 
 [LinkedIn](https://www.linkedin.com/in/aditya-raunak-bb88472ab) · [Email](mailto:adityark24@iitk.ac.in)
 
+## Projects listed on my résumé
+
+| Project | What to inspect | Open |
+|---|---|---|
+| Filing-to-memo research assistant | Six curated financial figures from Tata Steel and JSW Steel feed two page-cited memos and a comparison CSV. The Python workflow also includes an optional local-model adapter for text PDFs. | [Implementation](ic-desk/desk.py) · [Example memo](ic-desk/examples/memo-2.md) · [Comparison CSV](ic-desk/examples/review_queue.csv) |
+| Deal sourcing and borrower screening | An issuer-ID screen groups five simulated lead records and explains why two issuers qualify, one needs review and one falls outside the illustrative INR 25–100 crore range. | [Python script and sample leads](ic-desk/deal_sourcing.py) |
+| Financial evidence evaluation suite | Seven test methods cover source-page and amount checks, conflicting claims, missing inputs and leverage calculations, including zero EBITDA. | [Tests](ic-desk/test_desk.py) · [Fixtures](ic-desk/fixtures.json) |
+| Borrower downside and cash-flow analysis | Notebook sections 1–2 stress Tata Steel’s FY2026 leverage and isolate the effect of the working-capital release on cash after capex. | [Executed analysis and outputs](credit-research/credit_research.ipynb) |
+| AWS filing ingestion workflow | Notebook section 4 contains the S3/SQS architecture proposal and a local replay of three delivery events producing two distinct job keys. | [Design and replay in section 4](credit-research/credit_research.ipynb) |
+
 ## Featured engineering projects
 
 ### 01 · Sutradhar — expert sourcing and verification
