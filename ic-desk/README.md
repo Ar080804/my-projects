@@ -20,6 +20,17 @@ python3 -m unittest -v
 
 The standard-library demo processes six manually normalized facts from two FY2025 results releases. Fixture pages are short paraphrases mapped to original PDF pages. They are not raw PDF extractions. Each run writes Markdown memos, the evidence used and a CSV queue in output/.
 
+## Deal sourcing
+
+[deal_sourcing.py](deal_sourcing.py) groups incoming leads by issuer ID, keeps a list of sources and classifies each financing request against an illustrative INR 25–100 crore ticket range. The built-in example contains five simulated leads across logistics, healthcare, consumer and energy.
+
+```sh
+python3 deal_sourcing.py
+python3 deal_sourcing.py leads.csv > shortlist.csv
+```
+
+Input columns: `issuer_id,company,sector,purpose,ticket_crore,source`. The output includes the decision and the reason a borrower was shortlisted, flagged for review or found outside the example range.
+
 ## Optional PDF extraction
 
 With Poppler installed and an Ollama model already running locally, pass a text PDF, issuer, period, source URL and installed model name:
