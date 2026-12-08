@@ -1,0 +1,59 @@
+[
+  {
+    "company": "Tata Steel",
+    "period": "FY2025",
+    "source": "https://www.tatasteel.com/media/23818/fy2025-press-release.pdf",
+    "pages": [
+      "Annual consolidated revenue: INR 218,543 crore.\nReported annual EBITDA: INR 25,802 crore.\nYear-end net debt: INR 82,579 crore.\n"
+    ],
+    "claims": [
+      {
+        "metric": "revenue",
+        "value": 218543,
+        "page": 1,
+        "quote": "Annual consolidated revenue: INR 218,543 crore."
+      },
+      {
+        "metric": "ebitda",
+        "value": 25802,
+        "page": 1,
+        "quote": "Reported annual EBITDA: INR 25,802 crore."
+      },
+      {
+        "metric": "net_debt",
+        "value": 82579,
+        "page": 1,
+        "quote": "Year-end net debt: INR 82,579 crore."
+      }
+    ]
+  },
+  {
+    "company": "JSW Steel",
+    "period": "FY2025",
+    "source": "https://www.jswsteel.in/sites/default/files/assets/industry/steel/IR/Financial%20Performance/Financials/2024-25/Q4/JSW-Steel_Press-Release-Q4FY25.pdf",
+    "pages": [
+      "Annual consolidated revenue: INR 168,824 crore.\nAnnual operating EBITDA: INR 22,904 crore.\n",
+      "Year-end net debt: INR 76,563 crore.\n"
+    ],
+    "claims": [
+      {
+        "metric": "revenue",
+        "value": 168824,
+        "page": 1,
+        "quote": "Annual consolidated revenue: INR 168,824 crore."
+      },
+      {
+        "metric": "ebitda",
+        "value": 22904,
+        "page": 1,
+        "quote": "Annual operating EBITDA: INR 22,904 crore."
+      },
+      {
+        "metric": "net_debt",
+        "value": 76563,
+        "page": 2,
+        "quote": "Year-end net debt: INR 76,563 crore."
+      }
+    ]
+  }
+]
