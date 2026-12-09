@@ -4,7 +4,7 @@ I’m a third-year B.Tech student at IIT Kanpur. I work on backend services, ful
 
 | Project | Engineering focus | Start here |
 |---|---|---|
-| Sutradhar | Turn a natural-language request into a booking while enforcing budget and time constraints | [Agent workflow](https://github.com/Ar080804/Crust-data) · [Evaluation results](https://github.com/Ar080804/Crust-data/blob/main/backend/eval/latest.json) |
+| RightIntro | Turn a natural-language request into a booking while enforcing budget and time constraints | [Agent workflow](https://github.com/Ar080804/RightIntro) · [Evaluation results](https://github.com/Ar080804/RightIntro/blob/main/backend/eval/latest.json) |
 | FlatMatch | Connect a React interface to a PostgreSQL-backed rental search and matching service | [Application](FlatMatch/) · [Matching route](FlatMatch/backend/routes/compatibility.js) |
 | Credit Research Desk | Validate extracted figures, handle conflicting evidence and generate reproducible reports | [Python implementation](ic-desk/desk.py) · [Test suite](ic-desk/test_desk.py) |
 
@@ -22,11 +22,11 @@ I’m a third-year B.Tech student at IIT Kanpur. I work on backend services, ful
 
 ## Featured engineering projects
 
-### 01 · Sutradhar — expert sourcing and verification
+### 01 · RightIntro — expert sourcing and verification
 
 Our ContextCon team built an agent that turns a research request into a shortlist of experts and checks work-history claims against Crustdata. I worked on the backend and agent. Sunil handled integrations, evaluation and onboarding, and Deepak built the frontend. Across 60 evaluation runs, the team recorded zero budget violations and caught all four planted fake profiles.
 
-[Project and demo](https://github.com/Ar080804/Crust-data) · [Recorded evaluation](https://github.com/Ar080804/Crust-data/blob/main/backend/eval/latest.json)
+[Project](https://github.com/Ar080804/RightIntro) · [Live demo](https://rightintro.vercel.app) · [Recorded evaluation](https://github.com/Ar080804/RightIntro/blob/main/backend/eval/latest.json)
 
 ### 02 · FlatMatch — rental search and compatibility
 
